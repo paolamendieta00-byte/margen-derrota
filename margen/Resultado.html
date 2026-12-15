@@ -1,0 +1,7 @@
+{{ block title }}Resultado del torneo{{ endblock }}
+{{ block content }}
+<div style="border-left:8px solid #212529;padding:6px 0 6px 18px;font-size:1.35rem;margin:16px 0">
+  {{ for l in lineas }}<p class="mb-2">{{ l }}</p>{{ endfor }}
+</div>
+{{ next_button }}
+{{ endblock }}

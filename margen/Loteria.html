@@ -1,0 +1,14 @@
+{{ block title }}Elija una lotería{{ endblock }}
+{{ block content }}
+<p>Cada lotería tiene dos resultados con la misma probabilidad. Al final se lanzará una moneda virtual y recibirá el resultado de la lotería que elija. <b>Esta elección siempre se paga</b>, además de la decisión sorteada.</p>
+<table class="table table-sm" style="max-width:420px">
+  <thead><tr><th>Lotería</th><th class="text-end">Si sale cara</th><th class="text-end">Si sale sello</th></tr></thead>
+  <tbody>
+  {{ for f in filas }}
+    <tr><td>{{ f.n }}</td><td class="text-end">{{ f.cara }}</td><td class="text-end">{{ f.sello }}</td></tr>
+  {{ endfor }}
+  </tbody>
+</table>
+{{ formfields }}
+{{ next_button }}
+{{ endblock }}

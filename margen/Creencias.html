@@ -1,0 +1,9 @@
+{{ block title }}Algunas preguntas sobre el torneo{{ endblock }}
+{{ block content }}
+<p>Ordenamos de menor a mayor los puntajes que obtuvieron en el torneo las personas de las sesiones anteriores y los dividimos en cuatro grupos del mismo tamaño. Indique en cuál cree que estaría su puntaje del torneo. <b>Si acierta, recibe $1 adicional.</b></p>
+{{ formfield 'creencia' }}
+<hr>
+{{ formfield 'atrib_habilidad' }}
+{{ formfield 'atrib_suerte' }}
+{{ next_button }}
+{{ endblock }}
